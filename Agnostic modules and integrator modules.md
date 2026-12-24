@@ -15,6 +15,12 @@ The rule for every InEngine module and for every PHP system and site built on In
 | Holds | Behavior, config, contracts, events, hooks, neutral screens | Views, menu items, words, roles, audiences, tools for the AI connector |
 | Lives in | A repository of its own | `Modules/` of the system, as a sub repository where it is maintained on its own |
 
+## Where integrator modules live on GitHub
+
+- Has the system an organization of its own? Then each integrator module is a repository there, otherwise next to the repository of the system.
+- **Private by default**, also when the other repositories of the organization are public. Making one public is a decision of its own.
+- The system includes it as a Git submodule in `Modules/`. A server that gets its packages with Composer needs a read-only token for these repositories, and so does CI.
+
 ## How the two meet
 
 - Config: views, layouts, routes, roles, models.
