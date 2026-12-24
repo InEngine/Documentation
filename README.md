@@ -11,6 +11,7 @@
 | [Identity and Auth.md](Identity%20and%20Auth.md) | User hub, social companions, Person, registry / optional modules |
 | [Scaffolded modules.md](Scaffolded%20modules.md) | New local scaffolds (auth companions, Person, modulus-config, Theme) — no prod code yet |
 | [Module naming and UI.md](Module%20naming%20and%20UI.md) | UI display labels vs Composer package names; CLI shortcuts |
+| [Agnostic modules and integrator modules.md](Agnostic%20modules%20and%20integrator%20modules.md) | **The rule for all modules and systems:** modules know no system, ties go into integrator modules |
 | [ci/](ci/) | Step 11 workflow templates (Pest / PHPStan / Pint) — not UI |
 
 **Licensing (2026-11-19):** Core / Modulus / Modulus Composer / Skeleton = **MIT**. `modulus-ui` = **private Pro**.
